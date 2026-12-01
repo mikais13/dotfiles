@@ -30,7 +30,7 @@
     "line_numbers": true
   },
   "hover_popover_delay": 300,
-  "auto_signature_help": true,
+  "auto_signature_help": false,
   "sticky_scroll": {
     "enabled": true
   },
