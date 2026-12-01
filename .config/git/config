@@ -20,6 +20,8 @@
 	log-oga = log --oneline --graph --all
 	st = status
 	sw = switch
+	aa = add -A
+	ad = add
 [init]
 	defaultBranch = main
 [core]
